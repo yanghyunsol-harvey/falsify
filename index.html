@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en-us">
-  <head>
+  <head><script src="intro/intro.js"></script>
     <meta charset="utf-8">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
     <title>Unity Web Player | Falsify</title>
@@ -11,6 +11,8 @@ html,body{margin:0;height:100%;background:#0d0a10;overflow:hidden}
 #unity-container,#unity-container.unity-desktop,#unity-container.unity-mobile{position:fixed!important;left:50%!important;top:50%!important;transform:translate(-50%,-50%)!important;width:min(100vw,177.78vh)!important;height:min(100vh,56.25vw)!important}
 #unity-canvas{width:100%!important;height:100%!important}
 #unity-footer{display:none!important}
+body{background:transparent!important}
+body::before{content:'';position:fixed;inset:-40px;z-index:-1;background:url(thumbnail.png) center/cover;filter:blur(22px) brightness(.4)}
 </style>
 <script>
 addEventListener('contextmenu',function(e){e.preventDefault();});
@@ -18,8 +20,7 @@ addEventListener('keydown',function(e){if([' ','ArrowUp','ArrowDown','ArrowLeft'
 addEventListener('mousedown',function(){var c=document.querySelector('#unity-canvas');if(c)c.focus();});
 </script>
 <meta property="og:title" content="Falsify">
-<meta property="og:description" content="배신당한 사제 쥐가 자리를 되찾으러 가는 2D 액션">
-<meta property="og:image" content="https://yanghyunsol-harvey.github.io/falsify/thumbnail.png">
+<meta property="og:image" content="https://falsify-liargames.github.io/thumbnail.png">
 </head>
   <body>
     <div id="unity-container" class="unity-desktop">
