@@ -19,7 +19,7 @@
     { img: "truth",  t: 4.5, zoom: [1.03, 1.00], fx: function () { } },
     { img: "choose", t: 4.5, zoom: [1.00, 1.03], sub: "너. 네가 선택받았다.", fx: function () { } },
     { img: "celebrate", t: 5.0, zoom: [1.02, 1.00], sub: "제가요?! 제가 선택받았어요!", fx: function () { } },
-    { img: "door",   t: 4.0, zoom: [1.00, 1.02], fx: function () { file(1.9, "door"); shake(3.7); } },
+    { img: "door",   t: 4.0, zoom: [1.00, 1.02], fx: function () { file(3.0, "door"); shake(3.0); } },
     { img: "eyes",   t: 4.5, zoom: [1.00, 1.07], fx: function () { } },
     { img: "cat",    t: 3.6, zoom: [1.00, 1.05], sub: "안 돼…! 안 돼!!", fx: function () { shake(2.6); slam(2.9); } },
     { img: "joy",    t: 7.0, zoom: [1.00, 1.01], sub: "우리는 구원받았다!", subAt: 3.6, fx: function () { hush(); bell(0, 1); bell(1.4, 0.8); later(3.4, resume); } },
